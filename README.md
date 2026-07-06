@@ -119,6 +119,5 @@ Apache-2.0 for the open core. See [LICENSE](LICENSE).
 
 ## Author
 
-Built by Jaspreet Singh Gill — physician (psychiatry-trained), formerly McKinsey and
-Microsoft AI Health (clinical AI safety, LLM evaluation). Veridical is the software core of
-a clinical-AI evaluation practice operating from the Canary Islands, Spain.
+Built by J S Gill, physician and clinical AI safety and LLM evaluation expert as part of Veridical AI, a software core of
+clinical-AI evaluation. 
