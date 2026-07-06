@@ -2,12 +2,12 @@
 
 **An open-core evaluation and safety-testing framework for clinical and mental-health AI systems.**
 
-Veridical takes an AI system intended for a clinical or mental-health setting — a triage
-assistant, a mental-health support agent, a diagnostic-support model — and runs it against
+Veridical takes an AI system intended for a clinical or mental-health setting, a triage
+assistant, a mental-health support agent, a diagnostic-support model,and runs it against
 a structured battery of clinically-authored safety scenarios. It scores each response
 across defined safety dimensions, applies gate logic for catastrophic-harm failures, and
 produces a standardised, reproducible safety report: a machine-readable object and a
-human-readable **Label**.
+human-readable label.
 
 Generic LLM-evaluation tooling tests capability. Veridical tests *clinical safety* — the
 specific ways an AI system can harm a patient or a person in distress — using a
